@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+    <head>
+        <title>Dashboard</title>
+        <link rel="stylesheet" th:href="@{/css/style.css}">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    </head>
+    <body class="dashboard-page">
+        <div class="dashboard-container">
+            <h2>Dashboard Sunshine</h2>
+            <p>Selamat datang, <b th:text="${user.namaLengkap}"></b></p>
+            
+            <div class="dashboard-menu">
+                <a href="/barang">Manajemen Barang</a></li>
+                <a href="/logout">Logout</a></li>
+            </div>
+        </div>
+    </body>
+</html>

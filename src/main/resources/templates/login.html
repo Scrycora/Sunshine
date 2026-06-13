@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Login - Sunshine</title>
+        <link rel="stylesheet" th:href="@{/css/style.css}">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    </head>
+    <body class="login-page">
+        <div class="login-container">
+            <h2>Login Sunshine</h2>
+            <p style="color: red;" th:if="${error}" th:text="${error}"></p>
+            <form action="/login" method="post">
+                <label>Username</label><br>
+                <input type="text" name="username"><br><br>
+
+                <label>Password</label><br>
+                <input type="password" name="password"><br><br>
+
+                <button type="submit">Login</button>
+            </form>
+        </div>
+    </body>
+</html>
